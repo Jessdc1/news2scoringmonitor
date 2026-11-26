@@ -2,7 +2,7 @@
 
 > **GenAI acknowledgement:** I acknowledge the use of Claude (Opus 5.5, Anthropic, https://claude.ai/) to help write this README and to help me learn Git and GitHub. This is allowed under the 'Full GenAI co-creation' category for Assessment 2.
 >
-> The Python code is Assessment 1 work, which follows the stricter GenAI-Assisted Reviewer rules. Each code file has its own GenAI acknowledgement at the top.
+> Each code file has its own GenAI acknowledgement at the top.
 
 ## What is this project?
 
