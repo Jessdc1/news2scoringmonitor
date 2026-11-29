@@ -1,3 +1,10 @@
+# GenAI acknowledgement:
+# I acknowledge the use of Claude (Opus 5.5, Anthropic, https://claude.ai/) as a 'GenAI-assisted reviewer'
+# To provide feedback on a draft of my work.
+# To explain difficult Python concepts that I was unsure on. 
+# It reviewed my code and highlighted errors in spelling and grammar improvements.
+# All code was written by myself with the help of lecture notes, Python coding guides.
+
 """
 Tests for functions file to ensure all code works
 """
