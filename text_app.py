@@ -1,5 +1,5 @@
 # GenAI acknowledgement:
-# I ackowledge the use of Claude (Opus 5.5, Anthropic, https://claude.ai/) as a 'GenAI-assisted reviewer
+# I acknowledge the use of Claude (Opus 5.5, Anthropic, https://claude.ai/) as a 'GenAI-assisted reviewer'
 # To provide feedback on a draft of my work.
 # To explain difficult Python concepts that I was unsure on. 
 # It reviewed my code and highlighted errors in spelling and grammar improvements.
@@ -126,14 +126,14 @@ def add_patient():
     """
     add patient will ask the nurse for the patients id and spo2 scale and will check the patient doesnt already exist. It will then create a new patient.
     """
-    patient_id = input("What is the patients id? e.g. P001").strip().upper()
+    patient_id = input(" What is the patients id? e.g. P001").strip().upper()
     if patient_id == "":
-        print("Please enter a patient ID")
+        print(" Please enter a patient ID")
         return
     if patient_id in ward:
-        print("Patient already exists")
+        print(" Patient already exists")
         return
-    spo2_scale = validate_number("What SpO2 scale is the patient on? (1 or 2) ", 1,2)
+    spo2_scale = validate_number(" What SpO2 scale is the patient on? (1 or 2) ", 1,2)
     new_patient = Patient(patient_id, spo2_scale)
     ward[patient_id] = new_patient
     print(f"Patient {patient_id} added to the ward.")
@@ -143,7 +143,7 @@ def view_ward():
     view ward will show the nurse the patients id,overall score and risk level and a message if no patient is present.
     """
     if len(ward) == 0:
-        print("No patients are visible in the ward")
+        print(" No patients are visible in the ward")
         return
     for patient in sorted(ward.values(), key= get_risk_rank, reverse=True):
         latest = patient.latest_observation()
@@ -157,9 +157,9 @@ def view_history():
     """
     view history will show the nurse the patients previous history,scores and risk level.
     """
-    patient_id = input("what is the patients id number?").strip().upper()
+    patient_id = input(" what is the patients id number?").strip().upper()
     if patient_id not in ward:
-        print("Patient does not exist in the ward")
+        print(" Patient does not exist in the ward")
         return
     patient = ward[patient_id]
     if len(patient.history) == 0:
@@ -174,15 +174,15 @@ def view_history():
 running=True
 while running:
     print("NEWS2 Ward Monitor App")
-    print("1.Add patient")
+    print("1. Add patient")
 
-    print("2.Record observations")
+    print("2. Record observations")
 
-    print("3.View ward")
+    print("3. View ward")
 
-    print("4.View history")
+    print("4. View patient history")
 
-    print("5.Close")
+    print("5. Close")
     
     choice=input("Choose an option from 1-5:").strip()
 
