@@ -1,5 +1,5 @@
 # GenAI acknowledgement:
-# I ackowledge the use of Claude (Opus 5.5, Anthropic, https://claude.ai/) as a 'GenAI-assisted reviewer
+# I acknowledge the use of Claude (Opus 5.5, Anthropic, https://claude.ai/) as a 'GenAI-assisted reviewer'
 # To provide feedback on a draft of my work.
 # To explain difficult Python concepts that I was unsure on. 
 # It reviewed my code and highlighted errors in spelling and grammar improvements.
