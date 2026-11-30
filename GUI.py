@@ -74,7 +74,7 @@ class Application(tk.Frame):
         self.history_btn["command"] = self.view_history
         self.history_btn.pack(pady=10)
 
-        self.QUIT = tk.Button(self, text="QUIT", fg="blue", command=self.master.destroy) #Button 5 closes down the app
+        self.QUIT = tk.Button(self, text="QUIT", fg="red", command=self.master.destroy) #Button 5 closes down the app
         self.QUIT.pack(pady=10)
 
     def add_patient(self):
