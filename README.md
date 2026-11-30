@@ -92,6 +92,6 @@ If everything works, it prints `All tests passed`. If a test fails, Python stops
 ## Known limitations
 
 - A patient is only saved once they have at least one observation. If you add a patient and close the app without recording anything, that patient is lost.
-- The allowed ranges for each vital sign are based on published sources but have not been checked by clinicians.
+
 
 
